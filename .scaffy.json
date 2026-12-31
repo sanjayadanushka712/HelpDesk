@@ -1,0 +1,12 @@
+{
+  "name": "HelpDesk",
+  "package_name": "helpdesk",
+  "scaffy_version": "0.4.1",
+  "layout": "flat",
+  "with_db": false,
+  "with_alembic": false,
+  "with_tests": false,
+  "with_docker": false,
+  "with_ci": false,
+  "with_repositories": false
+}
